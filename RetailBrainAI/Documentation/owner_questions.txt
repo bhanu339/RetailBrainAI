@@ -1,0 +1,26 @@
+
+PROJECT: Retail Brain AI
+BUSINESS: Nisha's Bread Corner
+
+SHOP-OWNER QUESTIONS
+
+1. Are all sales transactions recorded daily?
+
+2. Are discounts applied before or after calculating the total amount?
+
+3. Is the large order of 100 Multigrain Bread units genuine?
+
+4. Are T003 and T004 two separate genuine purchases?
+
+5. Why was the Residential store report missing on 08-12-2026?
+
+6. Does a report showing zero sales mean the store had no transactions?
+
+7. Should online and shop-counter sales be analysed separately?
+
+8. At what time should daily reports be submitted?
+
+NOTE:
+These are questions prepared for the shop owner.
+Answers must be confirmed by the owner.
+No assumed answers are treated as real business facts.

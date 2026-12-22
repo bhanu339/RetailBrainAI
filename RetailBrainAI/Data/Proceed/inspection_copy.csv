@@ -1,0 +1,13 @@
+Transaction_ID,Date,Store,Product,Quantity,Unit_Price,Discount,Channel
+T001,01-12-2026,College Road,White Bread,10,40,0,Shop Counter
+T002,01-12-2026,Residential,Wheat Bread,5,50,10,Online
+T003,02-12-2026,College Road,White Bread,10,40,0,Online
+T004,02-12-2026,College Road,White Bread,10,40,0,Online
+T005,03-12-2026,Residential,Multigrain Bread,100,60,200,Shop Counter
+T006,04-12-2026,College Road,Wheat Bread,8,50,0,Shop Counter
+T007,05-12-2026,Residential,White Bread,12,40,20,Online
+T008,06-12-2026,College Road,Multigrain Bread,5,60,0,Shop Counter
+T009,08-12-2026,Residential,Wheat Bread,10,50,0,Online
+T010,10-12-2026,College Road,White Bread,15,40,50,Online
+T011,12-12-2026,Residential,Multigrain Bread,8,60,0,Shop Counter
+T012,14-12-2026,College Road,Wheat Bread,20,50,100,Online

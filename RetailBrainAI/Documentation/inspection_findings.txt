@@ -1,0 +1,35 @@
+
+PROJECT: Retail Brain AI
+BUSINESS: Nisha's Bread Corner
+DATA INSPECTION REPORT
+
+1. Total transactions: 12
+
+2. Duplicate records:
+No duplicate Transaction_ID values were found.
+
+3. Similar transactions:
+T003 and T004 have similar purchase details.
+They have different transaction IDs, so they should not automatically be deleted.
+
+4. Large order:
+T005 contains 100 units of Multigrain Bread.
+This should be checked as a large order.
+
+5. Missing information:
+No missing Date, Store or Product values were detected.
+
+6. Discount check:
+Discounts should not exceed the total transaction value.
+
+7. Daily report issue:
+The Residential store report for 08-12-2026 is marked MISSING.
+This needs clarification.
+
+8. Zero-sales reports:
+A RECEIVED report with zero sales means the store confirmed no sales.
+It is different from a missing report.
+
+CONCLUSION:
+The data needs further verification before cleaning.
+Original raw data must be preserved.
